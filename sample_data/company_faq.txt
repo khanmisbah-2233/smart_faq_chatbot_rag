@@ -1,0 +1,17 @@
+SmartHelp Support FAQ
+
+What are your support hours?
+Our support team is available Monday through Friday from 9:00 AM to 6:00 PM.
+
+How can customers reset their password?
+Customers can reset their password by selecting the Forgot Password link on the login page and following the email instructions.
+
+Do you offer refunds?
+Refunds are available within 14 days of purchase if the service has not been used extensively.
+
+Where can customers find invoices?
+Invoices are available in the billing section of the customer dashboard.
+
+How long does onboarding take?
+Standard onboarding usually takes two to three business days after account verification.
+
